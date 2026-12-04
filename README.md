@@ -100,7 +100,7 @@ npx expo start
 
 <img width="739" height="1600" alt="WhatsApp Image 2026-12-04 at 23 54 54 (1)" src="https://github.com/user-attachments/assets/1a10125a-7fa6-410f-9235-6da62e050f0f" />
 
-<img width="739" height="1600" alt="WhatsApp Image 2026-12-04 at 23 54 54 (2)" src="https://github.com/user-attachments/assets/11cb7e19-e367-4289-b760-699bebb347c2" />
+<img width="250" height="541" alt="WhatsApp Image 2026-12-04 at 23 54 54 (2)" src="https://github.com/user-attachments/assets/11cb7e19-e367-4289-b760-699bebb347c2" />
 
 ## 📌 Catatan
 
