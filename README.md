@@ -92,15 +92,14 @@ npx expo start
 - Tunggu hingga aplikasi selesai dijalankan.
 
 ### 7. Tampilan Aplikasi
-<img width="739" height="1600" alt="image" src="https://github.com/user-attachments/assets/4cb3cf0e-db01-4c35-8c9a-360cbfa2cb8e" />
 
-<img width="739" height="1600" alt="WhatsApp Image 2026-12-04 at 23 54 53" src="https://github.com/user-attachments/assets/3f8c73bd-27ea-4868-bea4-694e2a487407" />
-
-<img width="739" height="1600" alt="WhatsApp Image 2026-12-04 at 23 54 54" src="https://github.com/user-attachments/assets/7d396103-7ca0-4b05-a399-94dc32f28614" />
-
-<img width="739" height="1600" alt="WhatsApp Image 2026-12-04 at 23 54 54 (1)" src="https://github.com/user-attachments/assets/1a10125a-7fa6-410f-9235-6da62e050f0f" />
-
-<img width="250" height="541" alt="WhatsApp Image 2026-12-04 at 23 54 54 (2)" src="https://github.com/user-attachments/assets/11cb7e19-e367-4289-b760-699bebb347c2" />
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/4cb3cf0e-db01-4c35-8c9a-360cbfa2cb8e" width="250" alt="Tampilan Aplikasi 1" />
+  <img src="https://github.com/user-attachments/assets/3f8c73bd-27ea-4868-bea4-694e2a487407" width="250" alt="Tampilan Aplikasi 2" />
+  <img src="https://github.com/user-attachments/assets/7d396103-7ca0-4b05-a399-94dc32f28614" width="250" alt="Tampilan Aplikasi 3" />
+  <img src="https://github.com/user-attachments/assets/1a10125a-7fa6-410f-9235-6da62e050f0f" width="250" alt="Tampilan Aplikasi 4" />
+  <img src="https://github.com/user-attachments/assets/11cb7e19-e367-4289-b760-699bebb347c2" width="250" alt="Tampilan Aplikasi 5" />
+</p>
 
 ## 📌 Catatan
 
