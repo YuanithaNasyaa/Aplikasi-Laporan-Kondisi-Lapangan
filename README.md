@@ -57,7 +57,7 @@ Database yang digunakan bernama `laporan_lapangan.db` dengan tabel `laporan`.
 ### 1. Clone Repository
 
 ```bash
-git clone https://github.com/USERNAME/Aplikasi-Laporan-Kondisi-Lapangan.git
+git clone https://github.com/YuanithaNasyaa/Aplikasi-Laporan-Kondisi-Lapangan.git
 ```
 
 ### 2. Masuk ke Folder Proyek
