@@ -1,0 +1,14 @@
+{
+  "expo": {
+    "name": "Laporan Lapangan",
+    "slug": "laporan-lapangan",
+    "scheme": "laporanlapangan",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "plugins": [
+      "expo-router",
+      "expo-sqlite",
+      "expo-status-bar"
+    ]
+  }
+}
